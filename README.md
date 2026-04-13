@@ -154,9 +154,21 @@ research/                  # Research pack (8 documents)
 
 ## Running the Evaluation
 
+Requirements: Python 3.8+ and either an Anthropic or OpenAI API key.
+
 ```bash
+# Clone and set up a virtual environment
+git clone https://github.com/jang1563/drug-safety-update-sensitivity-eval.git
+cd drug-safety-update-sensitivity-eval
+python3 -m venv .venv
+source .venv/bin/activate
+
 # Install dependencies
 pip install -r eval/requirements.txt
+
+# Run tests (optional)
+pip install pytest
+pytest tests/ -v
 
 # Run full evaluation (90 items)
 python eval/run_eval.py --model claude-sonnet-4-20250514 --judge claude-sonnet-4-20250514
@@ -195,8 +207,24 @@ Each evaluation run also writes `run_manifest.json` into the chosen output direc
 
 ## Citing
 
-If you use this benchmark, please cite this repository.
+If you use this benchmark, please cite:
+
+```
+Kim, J. (2026). Drug Safety Update Sensitivity Eval (v1.0.0) [Dataset].
+https://github.com/jang1563/drug-safety-update-sensitivity-eval
+```
+
+Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
 
 ## License
 
-Released under the [MIT License](LICENSE). FDA source documents referenced in the benchmark are public U.S. government information; benchmark packets are human-authored paraphrases with source URLs preserved (see [Source Policy](#source-policy)).
+This repository uses a split license:
+
+- **Code** (`eval/`, `scripts/`, `tests/`, all `.py` files) — [Apache License 2.0](LICENSE).
+- **Data, prompts, rubrics, figures, reports, research** (`data/`, `docs/`, `figures/`, `reports/`, `research/`, all `.md`/`.csv`/`.jsonl`/`.json`/`.png`/`.svg`) — [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE-DATA).
+
+**Non-profit / academic / personal use**: free under the terms above, with attribution.
+
+**For-profit / commercial use of the dataset, prompts, or rubrics**: requires a separate commercial license. Contact the author (see [CITATION.cff](CITATION.cff)) for commercial licensing.
+
+FDA source documents referenced in the benchmark are public U.S. government information; benchmark packets are human-authored paraphrases with source URLs preserved (see [Source Policy](#source-policy)).

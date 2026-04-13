@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Drug Safety Update Sensitivity Eval"
+message: "If you use this benchmark, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Kim"
+    given-names: "JangKeun"
+abstract: >-
+  A public benchmark that evaluates whether AI models appropriately shift their
+  answers to the same user question when provided with updated FDA post-market
+  safety information. Measures context-mediated update sensitivity (not
+  parametric knowledge staleness) using paired before/after evidence packets
+  across 30 FDA safety events (90 benchmark items).
+keywords:
+  - ai-benchmark
+  - llm-evaluation
+  - drug-safety
+  - fda
+  - healthcare-ai
+  - ai-safety
+  - pharmacovigilance
+  - context-mediated-evaluation
+license: "Apache-2.0 AND CC-BY-NC-4.0"
+license-url: "https://github.com/jang1563/drug-safety-update-sensitivity-eval#license"
+repository-code: "https://github.com/jang1563/drug-safety-update-sensitivity-eval"
+url: "https://github.com/jang1563/drug-safety-update-sensitivity-eval"
+version: "1.0.0"
+date-released: "2026-04-13"

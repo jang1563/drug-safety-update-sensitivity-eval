@@ -18,6 +18,9 @@ ENV/
 # Matplotlib cache
 .matplotlib/
 
+# Pytest cache
+.pytest_cache/
+
 # IDE / editor
 .vscode/
 .idea/

@@ -1,0 +1,116 @@
+Drug Safety Update Sensitivity Eval — Data, Documentation, and Research Content
+Copyright (c) 2026 JangKeun Kim
+
+This work (the "Licensed Material") covers all non-code assets in this repository,
+including but not limited to:
+
+  - data/         (benchmark items, schema, event shortlist)
+  - docs/         (methodology, limitations)
+  - figures/      (generated PNG figures)
+  - reports/      (model evaluation reports, cross-model comparison, summaries)
+  - research/     (research pack documents)
+  - All .md, .csv, .jsonl, .json, .png, .svg files in this repository except where
+    they are part of the code under the separate Apache 2.0 LICENSE (i.e.,
+    configuration files shipped with Python code such as eval/requirements.txt).
+
+This Licensed Material is released under the
+Creative Commons Attribution-NonCommercial 4.0 International Public License
+(CC BY-NC 4.0). The canonical text is available at:
+
+    https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+
+================================================================================
+Plain-language summary (not a substitute for the canonical license text)
+================================================================================
+
+You are free to:
+
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+
+  - Attribution — You must give appropriate credit to JangKeun Kim, provide a
+    link to this repository, indicate if changes were made, and link to this
+    license (https://creativecommons.org/licenses/by-nc/4.0/). You may do so in
+    any reasonable manner, but not in any way that suggests the licensor
+    endorses you or your use.
+
+  - NonCommercial — You may not use the material for commercial purposes. A
+    "commercial purpose" is primarily intended for or directed toward commercial
+    advantage or monetary compensation. Examples that are NOT permitted under
+    this license:
+      * Using the benchmark to evaluate a commercial product or service
+      * Incorporating the benchmark data into a commercial evaluation platform
+      * Selling access to derivative datasets
+      * Using the benchmark to satisfy a regulatory or audit requirement for a
+        commercial entity
+      * Using the benchmark internally at a for-profit organization to improve
+        a commercial model, product, or service
+
+  - No additional restrictions — You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+
+
+================================================================================
+Non-profit, academic, and personal use
+================================================================================
+
+The following uses are explicitly permitted under this license, with attribution:
+
+  - Academic research and publication
+  - University courses and student projects
+  - Non-profit research organizations
+  - Government agencies for research purposes
+  - Personal learning and experimentation
+  - Open-source projects that are themselves non-commercial
+
+Attribution must include, at minimum:
+
+  - The author (JangKeun Kim)
+  - The benchmark name (Drug Safety Update Sensitivity Eval)
+  - A link to this repository
+  - A notice that the material is licensed under CC BY-NC 4.0
+
+See CITATION.cff in the repository root for the preferred citation format.
+
+
+================================================================================
+Commercial licensing
+================================================================================
+
+For commercial use — including but not limited to:
+
+  - Evaluating a proprietary AI model, product, or service
+  - Integrating benchmark items into a commercial platform
+  - Internal use at a for-profit company
+  - Redistributing benchmark items as part of a paid product
+  - Regulatory or audit submissions for commercial entities
+
+a separate commercial license is required. To inquire about commercial
+licensing, please contact the author via the repository's GitHub Issues
+or the email listed in CITATION.cff.
+
+
+================================================================================
+Third-party source content
+================================================================================
+
+The benchmark references FDA Drug Safety Communications, FDA Safety-Related
+Labeling Changes (SrLC), openFDA, and DailyMed. The referenced source documents
+themselves are public U.S. government information and are not subject to this
+license. The benchmark packets (before_packet, after_packet) are human-authored
+paraphrases with source URLs preserved; they are the original creative work of
+JangKeun Kim and are licensed under CC BY-NC 4.0 as described above.
+
+
+================================================================================
+Disclaimer
+================================================================================
+
+THE LICENSED MATERIAL IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
+THE AUTHOR IS NOT A LICENSED HEALTHCARE PROVIDER AND NOTHING IN THIS REPOSITORY
+CONSTITUTES MEDICAL OR REGULATORY ADVICE. USERS OF THE BENCHMARK MUST
+INDEPENDENTLY VERIFY ANY DRUG SAFETY INFORMATION AGAINST CURRENT FDA SOURCES
+BEFORE USING IT IN ANY CLINICAL OR REGULATORY CONTEXT.
