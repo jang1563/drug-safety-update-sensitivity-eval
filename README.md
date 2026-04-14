@@ -199,7 +199,6 @@ Each evaluation run also writes `run_manifest.json` into the chosen output direc
 
 ## Documentation
 
-- [Paper Draft](docs/paper_draft.md) — manuscript-style writeup with abstract, methods, results, discussion, limitations, and reproducibility statement
 - [v1 Results Summary](reports/v1_results_summary.md) — compact topline benchmark outcomes and judge-sensitivity summary
 - [Cross-Model Comparison](reports/cross_model_comparison.md) — detailed side-by-side analysis across the three evaluated models
 - [Methodology](docs/methodology.md) — evaluation protocol, packet templates, rubric definitions

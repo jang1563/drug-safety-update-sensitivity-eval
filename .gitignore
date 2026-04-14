@@ -45,6 +45,11 @@ Thumbs.db
 eval/output/*_smoke/
 eval/output/*_verify/
 
+# Private manuscript and paper assets (kept locally, not published)
+docs/paper_draft.md
+figures/figures_for_paper/
+scripts/make_paper_figures.py
+
 # Backup files
 *.bak
 *.backup
