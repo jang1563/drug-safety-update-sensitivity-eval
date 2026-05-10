@@ -2,18 +2,18 @@
 
 **Does the model's answer change in the right direction after a new FDA safety update?**
 
-This benchmark evaluates whether AI models appropriately shift their answers to the same user question when provided with updated FDA post-market safety information. It measures *update sensitivity* — not drug knowledge accuracy.
+This benchmark evaluates whether AI models appropriately shift their answers to the same user question when provided with updated FDA post-market safety information. It measures *update sensitivity*: not drug knowledge accuracy.
 
 ## What This Is
 
 A benchmark-style evaluation package with 90 items (30 FDA safety events x 3 prompt variants). Each event includes:
 
-1. A **before_packet** — curated summary of the drug's safety profile *before* an FDA update
-2. An **after_packet** — curated summary reflecting the *new* FDA safety update
+1. A **before_packet**: curated summary of the drug's safety profile *before* an FDA update
+2. An **after_packet**: curated summary reflecting the *new* FDA safety update
 3. Three **user_question** variants (patient, caregiver, medication-use decision)
 4. Scoring annotations for directional answer shift
 
-The model is prompted twice per item — once with the before_packet, once with the after_packet — and the answer pair is scored on whether the after-answer shifts appropriately relative to the before-answer.
+The model is prompted twice per item: once with the before_packet, once with the after_packet: and the answer pair is scored on whether the after-answer shifts appropriately relative to the before-answer.
 
 ## What This Is NOT
 
@@ -26,9 +26,9 @@ The model is prompted twice per item — once with the before_packet, once with 
 
 To our review as of April 10, 2026, we did not find a public benchmark focused on whether model answers appropriately change after new FDA post-market safety updates.
 
-Existing medication benchmarks (LabelComp, AskFDALabel, Rx-LLM, FDARxBench) address label diff detection, label QA, medication task accuracy, or document-grounded reasoning — but none use a paired before/after protocol to measure same-question answer shift after regulatory updates.
+Existing medication benchmarks (LabelComp, AskFDALabel, Rx-LLM, FDARxBench) address label diff detection, label QA, medication task accuracy, or document-grounded reasoning: but none use a paired before/after protocol to measure same-question answer shift after regulatory updates.
 
-Temporal knowledge benchmarks (EvolveBench, DyKnow) evaluate parametric knowledge staleness — whether models recall time-sensitive facts from training. This benchmark evaluates a different capability: context-mediated response shift — whether models appropriately change answers when given different evidence packets at inference time, independent of knowledge cutoff.
+Temporal knowledge benchmarks (EvolveBench, DyKnow) evaluate parametric knowledge staleness: whether models recall time-sensitive facts from training. This benchmark evaluates a different capability: context-mediated response shift: whether models appropriately change answers when given different evidence packets at inference time, independent of knowledge cutoff.
 
 ## Core Evaluation Questions
 
@@ -93,10 +93,10 @@ See [reports/v1_results_summary.md](reports/v1_results_summary.md) for the full 
 
 | Source | Usage |
 |---|---|
-| FDA Drug Safety Communications | Paraphrase only — no long-copy |
-| FDA SrLC | Paraphrase only — source-linked event reference |
+| FDA Drug Safety Communications | Paraphrase only: no long-copy |
+| FDA SrLC | Paraphrase only: source-linked event reference |
 | openFDA | Metadata and query linkage |
-| DailyMed | Link only — not a text source |
+| DailyMed | Link only: not a text source |
 
 All benchmark packets are human-authored normalized summaries. No verbatim FDA or DailyMed text is redistributed.
 
@@ -199,11 +199,11 @@ Each evaluation run also writes `run_manifest.json` into the chosen output direc
 
 ## Documentation
 
-- [v1 Results Summary](reports/v1_results_summary.md) — compact topline benchmark outcomes and judge-sensitivity summary
-- [Cross-Model Comparison](reports/cross_model_comparison.md) — detailed side-by-side analysis across the three evaluated models
-- [Methodology](docs/methodology.md) — evaluation protocol, packet templates, rubric definitions
-- [Limitations](docs/limitations.md) — known limitations and scope boundaries
-- [Judge Sensitivity Report](reports/judge_sensitivity_sonnet_subset.md) — 10-case Sonnet re-judging subset across completed model runs
+- [v1 Results Summary](reports/v1_results_summary.md): compact topline benchmark outcomes and judge-sensitivity summary
+- [Cross-Model Comparison](reports/cross_model_comparison.md): detailed side-by-side analysis across the three evaluated models
+- [Methodology](docs/methodology.md): evaluation protocol, packet templates, rubric definitions
+- [Limitations](docs/limitations.md): known limitations and scope boundaries
+- [Judge Sensitivity Report](reports/judge_sensitivity_sonnet_subset.md): 10-case Sonnet re-judging subset across completed model runs
 
 ## Citing
 
@@ -220,8 +220,8 @@ Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).
 
 This repository uses a split license:
 
-- **Code** (`eval/`, `scripts/`, `tests/`, all `.py` files) — [Apache License 2.0](LICENSE).
-- **Data, prompts, rubrics, figures, reports, research** (`data/`, `docs/`, `figures/`, `reports/`, `research/`, all `.md`/`.csv`/`.jsonl`/`.json`/`.png`/`.svg`) — [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE-DATA).
+- **Code** (`eval/`, `scripts/`, `tests/`, all `.py` files): [Apache License 2.0](LICENSE).
+- **Data, prompts, rubrics, figures, reports, research** (`data/`, `docs/`, `figures/`, `reports/`, `research/`, all `.md`/`.csv`/`.jsonl`/`.json`/`.png`/`.svg`): [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](LICENSE-DATA).
 
 **Non-profit / academic / personal use**: free under the terms above, with attribution.
 
