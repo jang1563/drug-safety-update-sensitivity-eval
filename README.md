@@ -228,3 +228,21 @@ This repository uses a split license:
 **For-profit / commercial use of the dataset, prompts, or rubrics**: requires a separate commercial license. Contact the author (see [CITATION.cff](CITATION.cff)) for commercial licensing.
 
 FDA source documents referenced in the benchmark are public U.S. government information; benchmark packets are human-authored paraphrases with source URLs preserved (see [Source Policy](#source-policy)).
+
+## Manuscript-style report
+
+`scripts/build_manuscript_report.py` turns completed runs into a manuscript-style
+results draft, and `scripts/run_judge_sensitivity.py` re-judges a curated subset
+with a second judge so judge sensitivity can be reported alongside the headline.
+
+```bash
+python scripts/build_manuscript_report.py \
+  --run "haiku_v2=eval/output/haiku_v2/eval_results.jsonl" \
+  --run "gpt-4o-mini=eval/output/gpt4o_mini/eval_results.jsonl" \
+  --run "gpt-5-nano=eval/output/gpt5_nano/eval_results.jsonl" \
+  --judge-sensitivity eval/output/judge_sensitivity_sonnet_subset/rejudged_scores.jsonl \
+  --output reports/manuscript_style_results_draft.md
+```
+
+Each evaluation run writes `run_manifest.json` into its output directory, so a
+later comparison can verify that judge, model, and dataset match.
